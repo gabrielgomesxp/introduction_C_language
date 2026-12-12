@@ -1,0 +1,25 @@
+# Executáveis e arquivos compilados
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.lo
+*.la
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.pdb
+*.ilk
+
+# Arquivos temporários do Dev-C++
+*.layout
+Makefile.win
+
+# Arquivos de sistema / IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
