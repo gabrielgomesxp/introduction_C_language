@@ -1,25 +1,26 @@
 #include <stdio.h>
 #include <string.h>
 
-#define MAX_TEXT 256 // maximo de caracteres a ser puxado
+#define MAX_WORD 64 // maximo de caractere por palavras
+#define MAX_SENTENCE 512 // maximo de caractere por frase
 
 int main(){
 	
 	// phrase 0
 	printf("Hi there!\n");
-	char botName[MAX_TEXT] = "teacherBot" ;
+	char botName[MAX_WORD] = "teacherBot" ;
 	
 //-----------------------------
 	
 	// phrase 1
 	printf("My name is %s\n", botName);
-	char subject[MAX_TEXT] = "Linguagem C";
-	char topic[MAX_TEXT] = "Strings";
+	char subject[MAX_WORD] = "Linguagem C";
+	char topic[MAX_WORD] = "Strings";
 	
 //-----------------------------
 	
 	// phrase 2
-	char sentence[MAX_TEXT]; 
+	char sentence[MAX_SENTENCE]; 
 	snprintf(sentence, sizeof(sentence), "Today, you will learn about '%s' in '%s'", subject, topic);
 	/* --- SINTAXE: 
 		int snprintf(char *destino, size_t tamanho_max, const char *formato, ...);
@@ -33,7 +34,7 @@ int main(){
 //-----------------------------
 
 	// phrase 3
-	char strLengthIntro[MAX_TEXT];
+	char strLengthIntro[MAX_SENTENCE];
 	snprintf(strLengthIntro, sizeof(strLengthIntro), "Here is an example of using the length property on the word '%s'", subject);
 	printf("%s\n", strLengthIntro);
 		// phrase 3.a
@@ -71,7 +72,7 @@ int main(){
 		// Acessando a ultima palavra da variavel subject
 		if (lastWordSubject > 0) {
 			char lastWord = subject[lastWordSubject - 1];
-			printf("'%c'\n");
+			printf("'%c'\n", lastWord);
 		}
 
 //-----------------------------
